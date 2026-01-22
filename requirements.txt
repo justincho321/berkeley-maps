@@ -1,0 +1,14 @@
+# Core app + routing
+folium
+networkx
+numpy
+osmnx
+rasterio
+requests
+scikit-learn
+shapely
+streamlit
+streamlit-folium
+
+# Optional helper to download DEM tiles faster
+# elevation
